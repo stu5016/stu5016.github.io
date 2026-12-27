@@ -1,0 +1,53 @@
+@charset "utf-8";
+// 文章內容的排版
+.article {
+  overflow-wrap: break-word;
+
+  h1, h2, h3, h4 {
+    margin-top: 24px;
+    margin-bottom: 16px;
+  }
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  blockquote {
+    margin-bottom: 16px;
+    padding-left: 16px;
+    border-left: 4px solid #959da5;
+  }
+
+  ul, ol {
+    margin-bottom: 16px;
+    padding-left: 32px;
+  }
+
+  li ul, li ol {
+    margin-bottom: 0;
+  }
+
+  pre {
+    margin-bottom: 16px;
+    padding: 16px;
+    overflow-x: auto; // 過長的程式碼在區塊內捲動，不撐出卡片
+    overflow-wrap: normal;
+    font-size: 14px;
+    color: #24292e;
+    background-color: #f6f8fa;
+    border-radius: 3px;
+  }
+
+  code {
+    font-size: 85%;
+  }
+
+  pre code {
+    font-size: inherit;
+  }
+}

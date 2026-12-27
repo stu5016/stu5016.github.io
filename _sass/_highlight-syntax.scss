@@ -1,0 +1,17 @@
+@charset "utf-8";
+// Rouge 程式碼上色，配色在 #f6f8fa 背景上的對比至少 4.5:1
+.highlight {
+  .c, .ch, .cd, .cm, .cp, .cpf, .c1, .cs { color: #57606a; } // 註解
+  .k, .kc, .kd, .kn, .kp, .kr, .kt, .o, .ow { color: #b31d28; } // 關鍵字與運算子
+  .s, .sa, .sb, .sc, .dl, .sd, .s2, .se, .sh, .si, .sx, .s1 { color: #0a3069; } // 字串
+  .sr, .ss, .m, .mb, .mf, .mh, .mi, .mo, .mx, .il { color: #0550ae; } // 數字、符號與正規表示式
+  .na, .nb, .bp, .no, .py { color: #0550ae; } // 屬性、內建名稱與常數
+  .nc, .nn, .ne, .nv, .vc, .vg, .vi { color: #953800; } // 類別、命名空間與變數
+  .nf, .fm, .nd { color: #6f42c1; } // 函式
+  .nt { color: #116329; } // 標籤
+  .gp, .go { color: #57606a; } // 主控台提示字元與輸出
+  .gd { color: #82071e; background-color: #ffebe9; } // 刪除的行
+  .gi { color: #116329; background-color: #dafbe1; } // 新增的行
+  .ge { font-style: italic; }
+  .gs, .gh, .gu { font-weight: bold; }
+}

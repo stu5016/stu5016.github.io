@@ -11,7 +11,7 @@
 {% assign user = site.github.owner %}
 
 <!doctype html>
-<html>
+<html lang="{{ page.lang | default: site.lang | default: "en" }}">
   <head>
     <meta charset="utf-8">
     <title>{{ user.name }}</title>
